@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/natalie-o-perret/go-functionalish v1.9.0
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
